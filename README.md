@@ -66,7 +66,7 @@
 
 herascrape provides a read‑only Instagram scraping API that allows developers to retrieve public profile information, posts, reels and comments without requiring Instagram authentication. The service is unaffiliated with Instagram or Meta and operates solely on publicly available data. Pricing is flat‑rate at $0.40 per 1,000 successful calls with a $1 free credit on signup, and accepts crypto deposits. Documentation, pricing details and an MCP server for tool integration are publicly accessible.
 
-**Areas:** Instagram API · Data Scraping
+**Areas:** Instagram API · Data Scraping · Instagram · Scraping · Public Data · API
 
 ## herascrape on APIs.io
 
@@ -75,11 +75,17 @@ Everything profiled for herascrape is published on APIs.io rather than in this r
 ### APIs (2)
 
 - [herascrape API](https://apis.io/apis/herascrape-com/herascrape-api/) — Read‑only Instagram scraping API providing public profile, posts, reels and comments data.
-- [herascrape Api API](https://apis.io/apis/herascrape-com/herascrape-api-api/) — herascrape Api API: 45 operations.
+- [herascrape Public API](https://apis.io/apis/herascrape-com/herascrape-com-public-api/) — The public API from herascrape — 45 operation(s) for public.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [herascrape Agentic Access](https://apis.io/agentic-access/herascrape-com/herascrape-com-agentic-access/)
 
 #### Governance rules (1)
 
@@ -113,23 +119,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.3** — developing · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 45.5** — developing · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 56.7 |
-| Contract quality | 24.0 |
-| Contract governance | 79.1 |
+| Discoverability | 65.0 |
+| Contract quality | 45.9 |
+| Contract governance | 22.0 |
 | Operational transparency | 36.8 |
-| Developer ergonomics | 54.8 |
+| Developer ergonomics | 47.6 |
 | Access clarity | 44.7 |
 
-**Agent readiness 35.5** — agent-ready
+**Agent readiness 41.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
@@ -148,10 +154,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/herascrape-com/](https://apis.io/providers/herascrape-com/).
 
