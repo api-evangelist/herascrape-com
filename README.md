@@ -64,18 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-herascrape provides a read‑only Instagram scraping API that allows developers to retrieve public profile information, posts, reels and comments without requiring Instagram authentication. The service is unaffiliated with Instagram or Meta and operates solely on publicly available data. Pricing is flat‑rate at $0.40 per 1,000 successful calls with a $1 free credit on signup, and accepts crypto deposits. Documentation, pricing details and an MCP server for tool integration are publicly accessible.
+Herascrape provides a read‑only Instagram scraping API that allows developers to retrieve public profiles, posts, reels, comments, followers, stories, hashtags, locations and audio via a real‑time REST interface. It operates as an unofficial third‑party service, not affiliated with Instagram or Meta, offering flat‑rate pricing of $0.40 per 1,000 successful calls with a $1 free credit on signup and crypto deposit options. The service includes comprehensive documentation, pricing details, a blog, FAQ, status page, and an MCP server for integration tooling.
 
-**Areas:** Instagram API · Data Scraping · Instagram · Scraping · Public Data · API
+**Areas:** Company · Instagram · Scraping · API · Data
 
 ## herascrape on APIs.io
 
 Everything profiled for herascrape is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/herascrape-com/](https://apis.io/providers/herascrape-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
-- [herascrape API](https://apis.io/apis/herascrape-com/herascrape-api/) — Read‑only Instagram scraping API providing public profile, posts, reels and comments data.
-- [herascrape Public API](https://apis.io/apis/herascrape-com/herascrape-com-public-api/) — The public API from herascrape — 45 operation(s) for public.
+- [herascrape Public API](https://apis.io/apis/herascrape-com/herascrape-com-public-api/) — The public API from herascrape, for public.
 
 ### Published properties
 
@@ -107,9 +106,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://herascrape.com)
 - [Documentation](https://herascrape.com/docs)
 - [Getting started](https://herascrape.com/docs/getting-started/quickstart)
-- [API reference](https://api.herascrape.com/openapi.json)
 - [Pricing](https://herascrape.com/pricing)
-- [Support](https://herascrape.com/faq)
 - [Changelog](https://herascrape.com/changelog)
 - [Blog](https://herascrape.com/blog)
 - [Terms of service](https://herascrape.com/legal/terms)
@@ -119,18 +116,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.5** — developing · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 51.6** — developing · rubric 0.30.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 45.9 |
-| Contract governance | 22.0 |
-| Operational transparency | 36.8 |
-| Developer ergonomics | 47.6 |
-| Access clarity | 44.7 |
+| Discoverability | 71.7 |
+| Contract quality | 52.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 33.3 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 36.2 |
 
-**Agent readiness 41.0** — agent-ready (gated down from agent-native)
+**Agent readiness 41.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -144,20 +141,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | verified |
+| Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Government & Public Sector
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/herascrape-com/](https://apis.io/providers/herascrape-com/).
 
