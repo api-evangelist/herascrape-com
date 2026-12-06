@@ -64,5 +64,105 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-herascrape is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://herascrape.com
+herascrape provides a read‑only Instagram scraping API that allows developers to retrieve public profile information, posts, reels and comments without requiring Instagram authentication. The service is unaffiliated with Instagram or Meta and operates solely on publicly available data. Pricing is flat‑rate at $0.40 per 1,000 successful calls with a $1 free credit on signup, and accepts crypto deposits. Documentation, pricing details and an MCP server for tool integration are publicly accessible.
+
+**Areas:** Instagram API · Data Scraping
+
+## herascrape on APIs.io
+
+Everything profiled for herascrape is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/herascrape-com/](https://apis.io/providers/herascrape-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [herascrape API](https://apis.io/apis/herascrape-com/herascrape-api/) — Read‑only Instagram scraping API providing public profile, posts, reels and comments data.
+- [herascrape Api API](https://apis.io/apis/herascrape-com/herascrape-api-api/) — herascrape Api API: 45 operations.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [herascrape API Rules](https://apis.io/rules/herascrape-com/herascrape-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [herascrape Authentication](https://apis.io/security/herascrape-com/herascrape-com-authentication/)
+- [herascrape Domain Security](https://apis.io/security/herascrape-com/herascrape-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://herascrape.com)
+- [Documentation](https://herascrape.com/docs)
+- [Getting started](https://herascrape.com/docs/getting-started/quickstart)
+- [API reference](https://api.herascrape.com/openapi.json)
+- [Pricing](https://herascrape.com/pricing)
+- [Support](https://herascrape.com/faq)
+- [Changelog](https://herascrape.com/changelog)
+- [Blog](https://herascrape.com/blog)
+- [Terms of service](https://herascrape.com/legal/terms)
+- [Privacy policy](https://herascrape.com/legal/privacy)
+- [GitHub](https://github.com/herascrape)
+- [Status](https://status.herascrape.com)
+
+## API Evangelist rating
+
+**Kin Score 47.3** — developing · rubric 0.27.0 · scored 2026-12-06
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.7 |
+| Contract quality | 24.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 36.8 |
+| Developer ergonomics | 54.8 |
+| Access clarity | 44.7 |
+
+**Agent readiness 35.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/herascrape-com/](https://apis.io/providers/herascrape-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for herascrape: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/herascrape-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
